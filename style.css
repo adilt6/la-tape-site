@@ -67,11 +67,13 @@ a { color: var(--yellow); }
   line-height: 1;
 }
 .brand .tape { color: var(--yellow); display: inline-flex; align-items: center; gap: 0.15em; }
-.speed { display: inline-flex; flex-direction: column; gap: 0.09em; }
-.speed i { display: block; height: 0.09em; background: var(--yellow); border-radius: 1px; }
+.speed { display: inline-flex; flex-direction: column; gap: 0.05em; }
+.speed i { display: block; height: 0.06em; background: var(--yellow); border-radius: 1px; }
 .speed i:nth-child(1) { width: 0.55em; }
-.speed i:nth-child(2) { width: 0.42em; }
-.speed i:nth-child(3) { width: 0.28em; }
+.speed i:nth-child(2) { width: 0.46em; }
+.speed i:nth-child(3) { width: 0.37em; }
+.speed i:nth-child(4) { width: 0.28em; }
+.speed i:nth-child(5) { width: 0.19em; }
 
 .brand.big { flex-direction: column; align-items: flex-start; gap: 0; font-size: clamp(84px, 16vw, 150px); }
 .brand.big .la { margin-bottom: -0.28em; }
@@ -225,3 +227,5 @@ footer a { color: var(--muted); margin: 0 10px; }
   .top { flex-direction: column; gap: 10px; }
   .top nav a { margin: 0 10px; }
 }
+
+.brand .crest { height: 1.5em; vertical-align: middle; margin-right: 0.25em; }
