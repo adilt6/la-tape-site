@@ -228,4 +228,4 @@ footer a { color: var(--muted); margin: 0 10px; }
   .top nav a { margin: 0 10px; }
 }
 
-.brand .crest { height: 1.5em; vertical-align: middle; margin-right: 0.25em; }
+.brand .crest { height: 1.5em; vertical-align: middle; margin-right: 0.25em; transform: skewX(9deg); }  /* l'écusson reste droit */
